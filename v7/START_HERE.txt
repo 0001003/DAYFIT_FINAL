@@ -1,0 +1,8 @@
+DAYFIT V7 시작본
+1. 기존 V5 앱과 저장소는 보존합니다.
+2. README.md에서 데이터 범위·재배포 조건·개인정보 유의사항을 확인하세요.
+3. v7 폴더를 별도의 개발 저장소에 올립니다. 최종 제출 후 수정 금지인 기존 저장소는 변경하지 않습니다.
+4. Streamlit 새 앱의 Main file path: v7/app.py (폴더 자체를 올린 경우).
+5. Advanced settings > Secrets에서 GEMINI_API_KEY / GEMINI_MODEL / TOUR_API_KEY를 본인이 입력합니다. 새 앱은 기존 앱 Secrets를 자동 복사하지 않습니다.
+6. Deploy 후 연결 상태 및 자료 출처 > TourAPI 실제 연결 확인.
+7. 자연어 요청 → 동의 → 조건 확인 → 탐색. API 키 화면은 캡처/공유하지 마세요.
